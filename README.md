@@ -117,6 +117,16 @@ Proof-of-concept video demonstrations of agentic AI agent engineering, built wit
       <b>14) <a href="https://www.youtube.com/watch?v=o4VWeT9lADw">What Is a Tokenizer? Optimized Prompts, Fewer Tokens</a></b>
     </td>
   </tr>
+    <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=cFSdkHVkc7U">
+        <img src="https://img.youtube.com/vi/cFSdkHVkc7U/maxresdefault.jpg" alt="What Is a GitHub? Human-in-the-Loop (HITL)" width="100%">
+      </a>
+      <br>
+      <b>15) <a href="https://www.youtube.com/watch?v=cFSdkHVkc7U">What Is a GitHub? Human-in-the-Loop (HITL)</a></b>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 ## Connect 🤝
