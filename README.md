@@ -125,9 +125,63 @@ Proof-of-concept video demonstrations of agentic AI agent engineering, built wit
       <br>
       <b>15) <a href="https://www.youtube.com/watch?v=cFSdkHVkc7U">What Is a GitHub? Human-in-the-Loop (HITL)</a></b>
     </td>
-    <td width="50%"></td>
+          <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=D633OKDePI4">
+        <img src="https://img.youtube.com/vi/D633OKDePI4/maxresdefault.jpg" alt="Interactive PDF Workbook Engineering Using Python and Agentic AI" width="100%">
+      </a>
+      <br>
+      <b>16) <a href="https://www.youtube.com/watch?v=D633OKDePI4">Interactive PDF Workbook Engineering Using Python and Agentic AI</a></b>
+    </td>
   </tr>
 </table>
+
+## Interactive PDF Workbook Engineering Using Python and Agentic AI
+
+**Project:** The 3–2–1 Method: Calm. Focus. Go. — From Procrastination to Progress
+
+**Author and Developer:** Jon A. Barrett
+
+<img width="640" height="370" alt="image" src="https://github.com/user-attachments/assets/cf81a158-2f5f-4e93-a65d-e41f8a723824" />
+
+Image Credit: Jon A. Barrett | The 3–2–1 Method: Calm. Focus. Go. — From Procrastination to Progress.
+
+This 15-page, research-informed, reusable interactive PDF workbook demonstrates the integration of Python software engineering, agentic AI-assisted development, context engineering, content engineering, UX design, and Human-in-the-Loop (HITL) workflows.
+
+The project transforms traditional static PDF content into an interactive, self-paced educational resource designed to help individuals reduce procrastination, improve concentration, and develop productive work habits.
+
+### Engineering and UX Design Features
+
+- Python-based interactive PDF development
+- Agentic AI-assisted software engineering
+- Interactive assessments with immediate feedback
+- Fillable text fields, checkboxes, and drop-down menus
+- Interactive countdown timer with audio and pop-up notifications
+- Daily planner and weekly review
+- Reusable 30-day progress tracker
+- Human-in-the-Loop (HITL) functional testing and quality assurance
+- Research-informed content engineering with 18 documented references
+- Optional Adobe AI-assisted learning features
+
+### Project Demonstration and Resources
+
+📺 [Watch the 57-second YouTube demonstration](https://www.youtube.com/watch?v=D633OKDePI4)
+
+### Published Articles and UX Design Demonstrations
+
+- **Medium:** [How Can You Make Starting a Task Easier?](https://medium.com/@barrettrestore/how-can-you-make-starting-a-task-easier-d589599820ae)
+
+- **Substack:** [What Are Five Techniques to Reduce Procrastination?](https://barrettrestore.substack.com/p/what-are-five-techniques-to-reduce)
+
+- **Wix Website:** [The 3–2–1 Method — Official Interactive PDF Workbook Landing Page](https://barrettrestore.wixsite.com/jonwebsite/3-2-1-method-workbook)
+
+
+
+### Intellectual Property Notice
+
+This project is a commercially available educational product. The public video demonstration showcases the project's functionality and UX design without distributing the proprietary interactive PDF workbook or underlying source code.
+
+© Copyright 2025–2026 Jon A. Barrett. All rights reserved.
+
 
 ## Connect 🤝
 
