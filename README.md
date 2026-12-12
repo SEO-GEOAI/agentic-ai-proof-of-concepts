@@ -182,7 +182,77 @@ This project is a commercially available educational product. The public video d
 
 © Copyright 2025–2026 Jon A. Barrett. All rights reserved.
 
+---
 
+## Native Real-Time Speech-to-Speech AI Agent — Netlify Proof of Concept
+
+### Project Overview
+
+Designed and implemented a native real-time speech-to-speech AI agent prototype using Gemini Live API, Claude-assisted development, WebSocket communication, Node.js serverless functions, browser audio processing, API authentication, context engineering, and session resource governance.
+
+### AX/UX Application Screenshot
+
+<p align="center">
+  <img src="./Netlify%20POC%20Speech%20to%20Speech%20image%20121226.jpg" width="850" alt="Native Real-Time Speech-to-Speech AI Agent Netlify Proof of Concept">
+</p>
+
+### Technology Stack
+
+- Gemini Live API
+- Claude AI
+- JavaScript
+- WebSocket communication
+- Node.js serverless functions
+- Browser audio processing
+- Netlify
+
+### Engineering Workflow and Technical Components
+
+- Context engineering and system instructions
+- Gemini Live API integration
+- Browser-based microphone activation
+- API authentication and security controls
+- WebSocket connection management
+- Real-time browser audio processing
+- Native speech-to-speech AI integration
+- Agent Experience (AX) and User Experience (UX) design
+- Session management and resource governance
+- Serverless backend deployment
+- Human-in-the-Loop (HITL) integration testing
+- Authentication diagnostics and troubleshooting
+
+### Security and Resource Governance
+
+- Backend API credential management
+- Voice access authentication
+- 60-second private voice testing limit
+- Daily message usage monitoring
+- Unique session identifiers
+- Private Netlify deployment
+- Human-in-the-Loop (HITL) oversight
+
+### AX/UX Design Features
+
+- Start Voice Conversation
+- Mute
+- End Call
+- Separate text-to-speech functionality
+- New conversation and clear chat controls
+- Analytics navigation
+- Suggested questions
+- Professional research and portfolio resources
+
+### Project Status
+
+Implemented prototype privately deployed on Netlify for Human-in-the-Loop (HITL) integration testing and authentication diagnostics. Full end-to-end speech-to-speech validation remains pending.
+
+The screenshot documents the implemented application interface and visible session resource governance controls.
+
+Proprietary source code, system instructions, API credentials, and private deployment URL are intentionally withheld.
+
+**Copyright © 2026 Jon A. Barrett. All rights reserved.**
+
+---
 ## Connect 🤝
 
 Inquire about my agentic AI agent engineering and Claude Code, Claude Design, and Claude AI video workflow with LinkedIn messaging. 💻🎨🎥
