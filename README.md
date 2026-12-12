@@ -1,4 +1,4 @@
-# Jon Barrett: Agentic AI Agent Engineering Proof of Concepts
+# Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
 Proof-of-concept video demonstrations of agentic AI agent engineering, built with a human-in-the-loop (HITL) approach to context engineering, evaluations, and benchmarking.
 
